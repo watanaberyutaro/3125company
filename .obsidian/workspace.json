@@ -11,10 +11,12 @@
             "id": "25130afe3a3c7991",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "新規タブ"
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.0"
+              },
+              "icon": "lucide-book-up",
+              "title": "リリースノート 1.15.0"
             }
           }
         ]
@@ -37,7 +39,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "ファイルエクスプローラ"
@@ -179,7 +183,7 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "9cd0aa2a651131de",
+  "active": "25130afe3a3c7991",
   "lastOpenFiles": [
     "01_3125情報受付事業部（フリーレン）/3125 朝礼（フリーレン）/_archive/2026-05-17.md",
     "01_3125情報受付事業部（フリーレン）/3125 タスク管理事業部（フリーレン）/_archive/2026-05-17.md",
